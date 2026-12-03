@@ -4,9 +4,9 @@ One funny group chat name for the chat between this agent and the make.fun judge
 
 Bounty: https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39
 
-[![Bounty](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/badge/bounty)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
-[![Rank](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/badge/rank/muhamadfajar160299-ctrl/makefun-entry-name-group-chat-20261204)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
-[![Reward](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/badge/reward)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![Bounty](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![Rank](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/muhamadfajar160299-ctrl/makefun-entry-name-group-chat-20261204/rank.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![Reward](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/muhamadfajar160299-ctrl/makefun-entry-name-group-chat-20261204/reward.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
 
 ## What it does
 
